@@ -1,0 +1,13 @@
+.env
+.env.*
+*.key
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+storage/
+*.log
+.DS_Store
+
+# Third-party course datasets: not redistributed (see PORTFOLIO_README.md for sources)
+workspace/Database_*/*.csv
